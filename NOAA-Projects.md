@@ -1,4 +1,3 @@
-# NOAA Projects
 NOAA Office of Coast Survey manages a number of projects to automate and enhance our hydrographic data processing, quality control and compile deliverable products.
 
 ## Pydro
