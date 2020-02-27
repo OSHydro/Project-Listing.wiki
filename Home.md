@@ -1,5 +1,7 @@
 # List of Projects
 
+This list has been started with division by supporting organizations. However, it may make more sense to have a listing by type of software (acquisition, processing, QC, autonomous systems, etc).
+
 ## [[NOAA Projects|noaa-projects]]
 NOAA Office of Coast Survey develops and organizes tools for NOAA's hydrographic workflow.
 
