@@ -8,3 +8,6 @@ Most HydrOffice tools are also available in the [[NOAA Pydro Explorer|NOAA-Proje
 
 # [Common Data Readers](https://github.com/CCOMJHC/common_data_readers)
 This is a project to foster the development of data readers for various formats used in hydrography.
+
+# [Project 11](https://github.com/CCOMJHC/project11)
+Robotics Operating System (ROS) based tools for autonomous vessels with a focus on hydrographic survey operations
